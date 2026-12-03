@@ -37,9 +37,9 @@
 # ------
 [buildPlans.IosevkaCustom]
 family = "Iosevka Custom"
-spacing = "normal"
+spacing = "term"
 serifs = "slab"
-noCvSs = false
+noCvSs = false # what does this do exactly?
 exportGlyphNames = false
 
 [buildPlans.IosevkaCustom.variants.design]
@@ -193,7 +193,7 @@ shape = 658
 menu = 8
 css = "extra-expanded"
 
-[buildPlans.IosevkaCustom.widths.UltraExtended]
-shape = 720
-menu = 9
-css = "ultra-expanded"
+# [buildPlans.IosevkaCustom.widths.UltraExtended]
+# shape = 720
+# menu = 9
+# css = "ultra-expanded"

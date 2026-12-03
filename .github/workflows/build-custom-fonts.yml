@@ -1,6 +1,10 @@
 name: Build Custom Iosevka Fonts
 
-on: [push, workflow_dispatch]
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - '**'
 
 jobs:
   setup-matrix:
